@@ -45,3 +45,14 @@ A web-based project built using HTML, CSS, and JavaScript.
 I'm always interested in learning, collaborating, and connecting with fellow technology enthusiasts.
 
 Thanks for visiting my GitHub profile! 🚀
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thaiyalnayagi2008kee-a11y&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thaiyalnayagi2008kee-a11y&layout=compact&theme=tokyonight)
+
+## 🌱 Keep Learning, Keep Building!
+
+"Every project is a new opportunity to learn something."
+
